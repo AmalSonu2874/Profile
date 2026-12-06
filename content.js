@@ -12,7 +12,7 @@ const portfolioData = {
 
     // --- RESUME SPECIFIC TEXT ---
     resume: {
-        summary: "Passionate BCA student specializing in AI and Data Science with a strong foundation in Python, Java, and deep learning architectures. Dedicated to tackling real-world challenges by bridging the gap between intelligent backend models and responsive web experiences. Eager to leverage technical skills in machine learning, exploratory data analysis, and software engineering to drive AI innovation and deliver user-centric digital solutions."
+        summary: "BCA student specializing in Artificial Intelligence and Data Science with a CGPA of 9.3. Completed a Data Science internship at Sinro Robotics, gaining practical exposure to data-processing and predictive analytics workflows using Python and scikit-learn. Developed ARCADIA, a deep learning-based image classifier for traditional Indian painting styles, achieving 91.48% ensemble accuracy. Interested in applying machine learning, computer vision, and data analysis to real-world problems."
     },
 
     // --- SKILLS ---
@@ -20,94 +20,117 @@ const portfolioData = {
         {
             title: "Programming Languages",
             icon: "code-2",
-            resumeText: "Python, Java (OOP), C, SQL, JavaScript", // For PDF
+            resumeText: "Python, SQL, Java, C, JavaScript, Kotlin",
             tags: [
                 { name: "Python", iconClass: "devicon-python-plain" },
-                { name: "Java (OOP)", iconClass: "devicon-java-plain" },
-                { name: "C Program", iconClass: "devicon-c-plain" },
+                { name: "SQL", iconClass: "devicon-mysql-plain" },
+                { name: "Java", iconClass: "devicon-java-plain" },
+                { name: "C", iconClass: "devicon-c-plain" },
                 { name: "JavaScript", iconClass: "devicon-javascript-plain" },
-                { name: "SQL", iconClass: "devicon-mysql-plain" }
+                { name: "Kotlin", iconClass: "devicon-kotlin-plain" }
             ]
         },
         {
-            title: "Data Science & AI",
+            title: "Data Science & Machine Learning",
             icon: "brain-circuit",
-            resumeText: "Deep Learning, Machine Learning, EDA, NumPy, scikit-learn, OpenCV, CNNs", // For PDF
+            resumeText: "Machine Learning, Deep Learning, Exploratory Data Analysis, Computer Vision, Image Classification",
             tags: [
-                { name: "Deep Learning", iconClass: "lucide-brain" },
                 { name: "Machine Learning", iconClass: "lucide-cpu" },
-                { name: "EDA", iconClass: "lucide-bar-chart-2" },
-                { name: "NumPy", iconClass: "devicon-numpy-plain" },
-                { name: "Scikit-Learn", iconClass: "lucide-code" }
+                { name: "Deep Learning", iconClass: "lucide-brain" },
+                { name: "Exploratory Data Analysis", iconClass: "lucide-chart-no-axes-combined" },
+                { name: "Computer Vision", iconClass: "lucide-eye" },
+                { name: "Image Classification", iconClass: "lucide-image" }
             ]
         },
         {
-            title: "Web Development & Tools",
+            title: "Libraries & Frameworks",
+            icon: "library",
+            resumeText: "NumPy, scikit-learn, OpenCV, Flask, Pandas, Matplotlib",
+            tags: [
+                { name: "NumPy", iconClass: "devicon-numpy-plain" },
+                { name: "scikit-learn", iconClass: "lucide-brain-circuit" },
+                { name: "OpenCV", iconClass: "devicon-opencv-plain" },
+                { name: "Flask", iconClass: "devicon-flask-original" },
+                { name: "Pandas", iconClass: "devicon-pandas-plain" },
+                { name: "Matplotlib", iconClass: "lucide-chart-line" }
+            ]
+        },
+        {
+            title: "Web Technologies",
             icon: "layout",
-            resumeText: "HTML5, CSS3, Responsive Design, Git, GitHub", // For PDF
+            resumeText: "HTML5, CSS3, Responsive Design",
             tags: [
                 { name: "HTML5", iconClass: "devicon-html5-plain" },
                 { name: "CSS3", iconClass: "devicon-css3-plain" },
-                { name: "Web Designing", iconClass: "lucide-layout" },
-                { name: "Git", iconClass: "devicon-git-plain" },
-                { name: "GitHub", iconClass: "devicon-github-original" }
+                { name: "Responsive Design", iconClass: "lucide-monitor-smartphone" }
+            ]
+        },
+        {
+            title: "Computer Skills",
+            icon: "monitor",
+            resumeText: "Data Handling, Digital Documentation, File Management, Technical Workflows",
+            tags: [
+                { name: "Data Handling", iconClass: "lucide-database" },
+                { name: "Digital Documentation", iconClass: "lucide-file-text" },
+                { name: "File Management", iconClass: "lucide-folder-cog" },
+                { name: "Technical Workflows", iconClass: "lucide-workflow" }
             ]
         }
-    ],
-
-    // --- LANGUAGES (used in PDF resume) ---
-    languages: [
-        { name: "Malayalam", level: "Native" },
-        { name: "English", level: "Fluent" }
     ],
 
     // --- JOURNEY (EDUCATION & EXPERIENCE) ---
     journey: [
         {
             type: "EDUCATION",
-            title: "Bachelor of Computer Applications (AI & DS)",
-            institution: "Chinmaya Vishwa Vidhyapeeth",
-            location: "Onakkoor, Ernakulam, Kerala | Aug 2024 - Aug 2028",
-            description: "Developing a hybrid expertise in Data Science, Deep Learning architectures and robust software engineering.",
+            title: "Bachelor of Computer Applications (AI & Data Science)",
+            institution: "Chinmaya Vishwa Vidyapeeth",
+            location: "Onakkoor, Ernakulam, Kerala | Aug 2024 - Aug 2027",
+            description: "Currently pursuing the BCA programme with a CGPA of 9.3.",
             link: ""
         },
         {
             type: "EXPERIENCE",
             title: "Data Science Intern",
-            institution: "Sinro Robotics Pvt. Ltd",
+            institution: "Sinro Robotics Pvt. Ltd.",
             location: "Vyttila, Ernakulam, Kerala | May 2026 - Jun 2026",
-            description: "Analyzed real-world datasets and optimized deep learning workflows using Python and scikit-learn, collaborating with technical teams to build predictive machine learning models.",
+            description: "Supported data-processing and predictive analytics workflows using Python and scikit-learn. Collaborated with the technical team in developing machine learning models for predictive analytics.",
             link: "https://www.linkedin.com/posts/amal-sonu-09298a320_completed-an-ai-data-science-internship-activity-7479789120119222272-dOWj"
         },
         {
             type: "EXPERIENCE",
-            title: "IT Support Assistant",
+            title: "Information Technology Support Assistant",
             institution: "Janshree E Kendram",
             location: "Elanji, Ernakulam, Kerala | Jun 2025",
-            description: "Streamlined digital documentation and managed technical operations, assisting users with government portals to improve overall service delivery.",
+            description: "Assisted users with digital services and government portals. Maintained digital documentation and supported technology-related operations.",
             link: "https://www.linkedin.com/posts/amal-sonu-09298a320_completed-my-1-month-data-entry-assistant-activity-7353841900317016065-1G6j"
         }
     ],
 
-    // --- CERTIFICATIONS ---
+    // --- CERTIFICATIONS & ACHIEVEMENTS ---
     certificates: [
         {
             title: "Galactic Problem Solver",
             issuer: "NASA International Space Apps Challenge 2024",
-            description: "Recognized for innovative problem solving at the international hackathon.",
+            description: "Recognized as a Galactic Problem Solver (October 2024).",
             link: "https://www.linkedin.com/posts/amal-sonu-09298a320_issued-by-nasa-international-space-apps-activity-7351640921995677696-Nm3W"
         },
         {
-            title: "Introduction to Python Course",
+            title: "Introduction to Python",
             issuer: "Analytics Vidhya",
-            description: "Completed comprehensive certification course in Python programming.",
+            description: "Certification (July 2025).",
             link: "https://www.linkedin.com/posts/amal-sonu-09298a320_issued-by-analytics-vidhya-date-july-13-activity-7351641498230132736-WxCt"
         },
         {
-            title: "Core Technical Team Member",
-            issuer: "International Inter-University Fest",
-            description: "Served on the core technical team managing event systems and operations.",
-            link: "https://www.linkedin.com/posts/amal-sonu-09298a320_achievement-technicalteam-chinmayavishwavidyapeeth-activity-7479817482464227328-inIb"
+            title: "Tech Project Expo Participant",
+            issuer: "Department of CST",
+            description: "Participated in the Department of CST Tech Project Expo (October 2026).",
+            link: ""
+        },
+        {
+            title: "Introduction to Networking Basics",
+            issuer: "Cisco Networking Academy",
+            description: "October 2026.",
+            link: ""
         }
     ],
 
@@ -115,13 +138,14 @@ const portfolioData = {
     projects: [
         {
             id: "01",
-            title: "ARCADIA",
+            title: "ARCADIA: Indian Painting Style Classification",
             subtitle: "ANCIENT RECOGNITION AND CLASSIFICATION FOR ART DISCOVERY",
-            description: "Developed a deep learning system dedicated to preserving heritage by classifying traditional art forms. Engineered and trained custom CNN architectures on tailored datasets to achieve high-accuracy image recognition.",
+            description: "Developed a 10-class deep learning image-classification model for traditional Indian painting styles using a dataset of 4,335 images. Implemented a two-phase training pipeline with four deep learning architectures and a weighted soft-voting ensemble that achieved 91.48% accuracy. Integrated the trained model into a Flask-based web interface for image-based painting style classification.",
             bullets: [
-                "Developed a deep learning system dedicated to preserving heritage by classifying traditional art forms.",
-                "Engineered and trained custom CNN architectures on tailored datasets to achieve high-accuracy image recognition."
-            ], // Bullets for the PDF
+                "Developed a 10-class image-classification model for traditional Indian painting styles using a dataset of 4,335 images.",
+                "Implemented a two-phase training pipeline using EfficientNet-B0, EfficientNet-V2-S, ConvNeXt-Tiny, and ResNet50. Combined their predictions through a weighted soft-voting ensemble, achieving 91.48% accuracy.",
+                "Integrated the trained model into a Flask-based web interface for image-based painting style classification."
+            ],
             link: "https://www.linkedin.com/posts/amal-sonu-09298a320_deeplearning-computervision-machinelearning-activity-7484899775192915969-I-dc",
             linkText: "View on LinkedIn",
             featured: true
